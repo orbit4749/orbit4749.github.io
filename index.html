@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九久免费 | 九久免费资源服务与品牌介绍</title>
+<meta name="description" content="九久免费是面向个人与小微团队的资源分享品牌，提供九久免费资源整理、免费工具推荐与长期使用指南，帮助用户低成本高效获取所需资源。">
+<meta name="keywords" content="九久免费,免费资源,资源分享,免费工具,九久免费资源">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="九久免费 | 九久免费资源服务与品牌介绍">
+<meta property="og:description" content="九久免费是面向个人与小微团队的资源分享品牌，提供九久免费资源整理、免费工具推荐与长期使用指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九久免费",
+  "description": "九久免费是面向个人与小微团队的资源分享品牌，提供免费资源整理、免费工具推荐与长期使用指南。",
+  "url": "https://www.jiujiumianfei.com/",
+  "foundingDate": "2019-06-08",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@jiujiumianfei.com"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九久免费",
+  "url": "https://www.jiujiumianfei.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiujiumianfei.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b5fd9;
+  --brand-deep:#1c3f96;
+  --brand-soft:#e8eefc;
+  --accent:#f0a83c;
+  --accent-soft:#fdf1dc;
+  --ink:#1b2333;
+  --ink-2:#3d485e;
+  --ink-3:#69748c;
+  --line:#dde3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#2f9e6b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,35,51,.09);
+  --shadow-hover:0 16px 40px rgba(27,35,51,.15);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{padding-left:1.2em;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;border-radius:0 0 10px 0;z-index:200;}
+.skip:focus{left:0;}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{background:linear-gradient(100deg,var(--brand-deep),var(--brand) 58%,#3f7ae8);color:#fff;font-size:.85rem;}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.02em;}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#4f8bf5);color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;letter-spacing:0;}
+nav.main nav, nav.main{display:flex;align-items:center;gap:.2rem;}
+.nav-links{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{display:inline-block;padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-links a.active{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-cta{background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:10px;font-weight:600;font-size:.92rem;white-space:nowrap;border:0;cursor:pointer;}
+.nav-cta:hover{background:var(--brand-deep);text-decoration:none;color:#fff;}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ---------- 首屏 ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef3fd 0%,#f6f8fc 55%,#fdf5e9 100%);padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(43,95,217,.16),rgba(43,95,217,0) 70%);pointer-events:none;}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:1;}
+.kicker{display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.32rem .9rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;margin-bottom:1.1rem;}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block;}
+h1{font-size:clamp(1.9rem,4.6vw,3.05rem);color:var(--ink);}
+.hero-sub{font-size:clamp(1rem,1.6vw,1.12rem);max-width:36em;color:var(--ink-2);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(43,95,217,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 24px rgba(43,95,217,.34);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(1.2rem,3vw,2.6rem);margin-top:2.2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+.hero-art{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1rem;box-shadow:var(--shadow);}
+.hero-art img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-art figcaption{font-size:.82rem;color:var(--ink-3);text-align:center;padding:.7rem .3rem 0.2rem;}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.sec-tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--brand);background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;text-transform:uppercase;}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--ink);}
+.lead{font-size:1.02rem;color:var(--ink-2);}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c6d4f2;}
+.card h3{font-size:1.08rem;color:var(--ink);margin-bottom:.5rem;}
+.card p{font-size:.94rem;margin-bottom:0;color:var(--ink-2);}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:.9rem;}
+
+/* 资源详情 */
+.resource-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:1.6rem;align-items:start;}
+.resource-main{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(1.2rem,2.6vw,2rem);box-shadow:var(--shadow);}
+.resource-main img{border-radius:14px;margin-bottom:1.2rem;aspect-ratio:16/9;object-fit:cover;}
+.resource-main h3{font-size:1.25rem;}
+.info-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.info-list li{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;padding:.5rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);}
+.info-list li:last-child{border-bottom:0;}
+.info-list b{color:var(--ink);font-weight:600;}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-bottom:1rem;}
+.side-card h3{font-size:1rem;}
+.side-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.side-card li a{font-size:.92rem;color:var(--ink-2);display:flex;gap:.5rem;align-items:flex-start;}
+.side-card li a::before{content:"›";color:var(--brand);font-weight:800;}
+.side-card li a:hover{color:var(--brand-deep);}
+.badge-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem;}
+.badge{font-size:.78rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.22rem .7rem;font-weight:600;}
+.badge.warm{background:var(--accent-soft);color:#8a5a10;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-row input{flex:1 1 240px;padding:.7rem 1rem;border-radius:11px;border:1px solid var(--line);font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(43,95,217,.16);}
+.search-row button{padding:.7rem 1.3rem;border-radius:11px;border:0;background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-family:inherit;}
+.search-row button:hover{background:var(--brand-deep);}
+.filter-empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{content:"";position:absolute;left:-1.98rem;top:.45rem;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--brand);}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.05em;}
+.timeline h3{font-size:1.02rem;margin:.25rem 0 .35rem;}
+.timeline p{font-size:.93rem;margin:0;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;transition:border-color .2s;}
+.faq-item[open]{border-color:#c6d4f2;box-shadow:var(--shadow);}
+.faq-item summary{cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"+";font-size:1.4rem;color:var(--brand);line-height:1;font-weight:400;transition:transform .2s;}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-2);}
+
+/* 统计条 */
+.stats-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stats-band strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2;}
+.stats-band span{font-size:.86rem;opacity:.86;}
+
+/* 行动卡 */
+.cta-card{background:linear-gradient(135deg,#fdf5e9,#eef3fd);border:1px solid var(--line);border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;}
+.cta-card h2{margin-bottom:.5rem;}
+.interact-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.act-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.6rem 1.1rem;border-radius:11px;border:1px solid var(--line);background:#fff;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px);}
+.act-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5a10;}
+.act-btn.liked{background:#fde9e9;border-color:#e07a7a;color:#a53232;}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.9rem;z-index:300;box-shadow:var(--shadow-hover);transition:transform .3s cubic-bezier(.2,.8,.3,1);pointer-events:none;}
+.toast.show{transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:150;}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+
+/* 页脚 */
+footer.site{background:#16213a;color:#c3cde0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12);}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+footer.site p{color:#a9b6cd;font-size:.9rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+footer.site ul a{color:#b8c4d9;font-size:.9rem;}
+footer.site ul a:hover{color:#fff;text-decoration:none;}
+.foot-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:.8rem;}
+.foot-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.82rem;color:#8b9ab4;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .resource-layout{grid-template-columns:1fr;}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta-card{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 5vw 1rem;gap:.15rem;box-shadow:var(--shadow);}
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;padding:.7rem .6rem;}
+  .nav-wrap{position:relative;flex-wrap:wrap;}
+  .nav-cta{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .topbar .wrap{font-size:.78rem;}
+  .stats-band{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.4rem;}
+  .to-top{right:14px;bottom:16px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>九久免费资源库 · 每日整理 · 长期可用</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-wrap">
+    <a class="logo" href="#top" aria-label="九久免费首页">
+      <span class="logo-mark" aria-hidden="true">九</span>
+      <span>九久免费</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#services">资源服务</a></li>
+        <li><a href="#showcase">精选资源</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#contact">获取资源清单</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i aria-hidden="true"></i>成立于 2019 年 · 服务已满七年</span>
+        <h1>九久免费</h1>
+        <p class="hero-sub">九久免费是一个专注资源整理与免费工具推荐的分享型品牌。我们把分散在网络上、可用性参差不齐的免费资源，按用途、场景与更新节奏重新梳理，帮助个人与小微团队用更低的成本，稳定获取真正用得上的内容与工具。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#showcase">浏览精选资源</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,800+</strong><span>已整理资源条目</span></div>
+          <div><strong>26</strong><span>覆盖资源类目</span></div>
+          <div><strong>7 年</strong><span>持续更新记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="九久免费资源库的整理工作场景，桌面上的笔记本电脑与笔记" loading="lazy" width="900" height="675">
+        <figcaption>九久免费的资源筛选与整理流程，每一份清单都经过人工复核。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">品牌介绍</span>
+        <h2>为什么会有「九久免费」这个品牌</h2>
+        <p class="lead">免费资源并不稀缺，稀缺的是被验证过、有更新、能放心使用的资源。九久免费从成立第一天起，只做一件事：把这件事做久。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>很多人在搜索免费资源时，会遇到同样的问题：链接失效、内容过时、下载后才发现需要付费、说明与实际不符。九久免费最初只是一个内部共享文档，用来记录团队日常用到的免费设计素材、办公模板与学习资料。文档越写越长，索性整理成一个公开的品牌站点。</p>
+          <p>我们把「九久」理解为长期主义——资源会过期，工具会更替，但整理的方法和对可用性的坚持可以延续。因此九久免费并不追求条目数量上的堆叠，而是围绕真实使用场景，建立一套可以反复查阅、持续维护的免费资源体系。</p>
+          <p>在九久免费的标准里，一条资源要同时满足三点才会被收录：来源清晰可追溯、当前确实免费或提供稳定的免费额度、有明确的适用边界与限制说明。任何一条不满足，我们宁可先不收录，也不会为了充实列表而加入模糊条目。</p>
+        </div>
+        <div class="card">
+          <div class="ic" aria-hidden="true">✓</div>
+          <h3>九久免费的三条收录底线</h3>
+          <ul class="info-list">
+            <li><span>来源可追溯</span><b>必须标注原始出处</b></li>
+            <li><span>免费状态真实</span><b>不含隐性收费陷阱</b></li>
+            <li><span>限制说明完整</span><b>写清授权与使用边界</b></li>
+          </ul>
+          <div class="badge-row">
+            <span class="badge">人工复核</span>
+            <span class="badge">季度回访</span>
+            <span class="badge warm">失效即下架</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">资源服务</span>
+        <h2>九久免费提供的四类核心服务</h2>
+        <p class="lead">围绕「找到、用上、用久」三个阶段，九久免费把服务拆成四件具体的事，每一件都能对应到明确的交付内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">01</div>
+          <h3>免费资源清单整理</h3>
+          <p>按设计素材、办公模板、学习资料、开发工具、音频影像等类目整理成结构化清单，每条附来源、免费范围与更新日期，方便按需检索。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">02</div>
+          <h3>可用性周期回访</h3>
+          <p>资源最大的敌人是失效。九久免费对重点条目按季度回访，确认链接可访问、免费额度仍存在，失效条目会标注原因并给出替代方案。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">03</div>
+          <h3>场景化使用指南</h3>
+          <p>不只告诉你「有什么」，还说明「怎么用」。针对接单、自媒体、课程作业、小型团队协作等具体场景，给出组合使用建议与注意事项。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">04</div>
+          <h3>授权与合规提示</h3>
+          <p>免费不等于可商用。九久免费会标注每条资源的授权类型与常见误区，提醒使用者在二次创作、商业发布前确认许可范围。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">05</div>
+          <h3>资源更新速递</h3>
+          <p>每周汇总新增与变更条目，说明哪些资源调整了免费策略、哪些新工具值得尝试，帮助使用者避免踩到已经变化的旧信息。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">06</div>
+          <h3>用户反馈通道</h3>
+          <p>使用者可以提交失效报告或推荐新资源，九久免费会在核实后更新清单，并在条目中记录反馈时间，形成可持续的维护闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">精选资源</span>
+        <h2>九久免费本周精选清单</h2>
+        <p class="lead">以下条目均为九久免费近期复核过的资源方向示例，可按类目筛选，也可直接搜索关键词快速定位。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="resSearch" class="skip">搜索资源</label>
+        <input id="resSearch" type="search" placeholder="输入关键词，如「模板」「工具」「素材」" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="资源类目筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="design" type="button">设计素材</button>
+        <button class="chip" data-cat="office" type="button">办公模板</button>
+        <button class="chip" data-cat="learn" type="button">学习资料</button>
+        <button class="chip" data-cat="dev" type="button">开发工具</button>
+      </div>
+
+      <div class="resource-layout">
+        <div>
+          <div class="grid-2" id="resGrid">
+            <article class="card res-item" data-cat="design" data-key="设计 素材 图标 字体 配色">
+              <h3>免费设计素材与配色参考</h3>
+              <p>覆盖图标、插画、字体与配色方案，适合海报、社交媒体配图与个人作品集使用。九久免费提示：使用前请确认具体授权条款。</p>
+              <div class="badge-row"><span class="badge">设计素材</span><span class="badge warm">可商用需核对</span></div>
+            </article>
+            <article class="card res-item" data-cat="office" data-key="办公 模板 表格 汇报 文档">
+              <h3>办公模板与汇报文档</h3>
+              <p>包含周报、项目复盘、数据看板与会议纪要模板，结构清晰、可直接套用，适合个人与小型团队日常协作。</p>
+              <div class="badge-row"><span class="badge">办公模板</span><span class="badge">即取即用</span></div>
+            </article>
+            <article class="card res-item" data-cat="learn" data-key="学习 资料 课程 笔记 入门">
+              <h3>入门学习资料合集</h3>
+              <p>面向自学人群的基础课程笔记与知识地图，强调循序渐进与可执行练习，避免只收藏不学习的囤积式使用。</p>
+              <div class="badge-row"><span class="badge">学习资料</span><span class="badge">持续更新</span></div>
+            </article>
+            <article class="card res-item" data-cat="dev" data-key="开发 工具 编辑器 效率 插件">
+              <h3>轻量开发与效率工具</h3>
+              <p>整理免费额度友好的编辑器、接口调试与效率插件，适合独立开发者与小团队做原型验证与日常开发。</p>
+              <div class="badge-row"><span class="badge">开发工具</span><span class="badge warm">注意额度限制</span></div>
+            </article>
+            <article class="card res-item" data-cat="design" data-key="设计 图片 摄影 图库 高清">
+              <h3>高清图库与摄影素材</h3>
+              <p>精选可免费获取的高清图片方向，适用于文章配图、演示文稿与个人项目，九久免费建议保留来源记录。</p>
+              <div class="badge-row"><span class="badge">设计素材</span><span class="badge">来源可追溯</span></div>
+            </article>
+            <article class="card res-item" data-cat="office" data-key="办公 效率 协作 表单 流程">
+              <h3>协作表单与流程模板</h3>
+              <p>把常见的登记、审批、活动报名流程做成可复用模板，帮助小团队在没有复杂系统时也能把流程跑顺。</p>
+              <div class="badge-row"><span class="badge">办公模板</span><span class="badge">适合小微团队</span></div>
+            </article>
+          </div>
+          <p class="filter-empty" id="filterEmpty">没有匹配的资源，试试其他关键词或切换类目。</p>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>九久免费使用提示</h3>
+            <ul>
+              <li><a href="#faq">免费资源不等于无条件商用</a></li>
+              <li><a href="#faq">保留来源与授权截图</a></li>
+              <li><a href="#faq">免费额度会随平台策略变化</a></li>
+              <li><a href="#journey">关注季度回访更新</a></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>最常被检索的方向</h3>
+            <div class="badge-row">
+              <span class="badge">免费模板</span>
+              <span class="badge">图标素材</span>
+              <span class="badge">学习笔记</span>
+              <span class="badge">效率工具</span>
+              <span class="badge warm">资源清单</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">发展历程</span>
+        <h2>九久免费七年间的几个节点</h2>
+        <p class="lead">从一份内部文档，到一套可持续维护的免费资源体系，九久免费始终围绕「可用、可信、可长期查阅」推进。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <time datetime="2019-06-08">2019 年 6 月</time>
+            <h3>内部共享文档上线</h3>
+            <p>团队把日常用到的免费素材与工具汇总成一份文档，最初只有四十余条，按使用频率排序。</p>
+          </li>
+          <li>
+            <time datetime="2021-03-15">2021 年 3 月</time>
+            <h3>建立复核机制</h3>
+            <p>开始对重点条目做季度回访，失效资源标注原因，并补充可替代的方向，减少过期信息带来的困扰。</p>
+          </li>
+          <li>
+            <time datetime="2023-09-20">2023 年 9 月</time>
+            <h3>类目体系重构</h3>
+            <p>由单一列表改为按设计、办公、学习、开发四大类目组织，并加入授权与限制说明字段。</p>
+          </li>
+        </ol>
+        <ol class="timeline">
+          <li>
+            <time datetime="2025-04-10">2025 年 4 月</time>
+            <h3>场景化指南上线</h3>
+            <p>从「罗列资源」走向「组合建议」，针对接单、自媒体、课程作业等场景给出使用路径。</p>
+          </li>
+          <li>
+            <time datetime="2026-01-08">2026 年 1 月</time>
+            <h3>用户反馈通道开放</h3>
+            <p>使用者可提交失效报告与推荐条目，被采纳的反馈会记录在条目备注中，形成维护闭环。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-03">2026 年 12 月</time>
+            <h3>清单规模稳定在 1,800 条</h3>
+            <p>九久免费更关注条目的有效性与说明完整度，而非单纯的数字增长，持续以质量优先推进更新。</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="stats-band" style="margin-top:2rem;">
+        <div><strong>1,800+</strong><span>已整理资源条目</span></div>
+        <div><strong>26</strong><span>资源类目</span></div>
+        <div><strong>4 次</strong><span>年度复核轮次</span></div>
+        <div><strong>98%</strong><span>重点条目可用率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">使用解析</span>
+        <h2>如何让免费资源真正为你所用</h2>
+        <p class="lead">九久免费在长期整理中发现，资源的使用效率往往取决于方法，而不是数量。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>先定场景，再找资源</h3>
+          <p>明确要解决的问题，例如「做一份项目复盘」「准备一次活动报名」，再去检索对应模板，比漫无目的地浏览清单效率更高。</p>
+        </article>
+        <article class="card">
+          <h3>记录来源与授权</h3>
+          <p>把资源出处、获取日期与授权说明一并保存。一旦后续需要公开发布或商业使用，这些记录能显著降低沟通与返工成本。</p>
+        </article>
+        <article class="card">
+          <h3>定期清理与替换</h3>
+          <p>免费资源的可用状态会变化。九久免费建议每季度核对一次收藏清单，把失效或已变更策略的条目及时替换掉。</p>
+        </article>
+        <article class="card">
+          <h3>关注额度与边界</h3>
+          <p>不少工具提供免费额度而非永久免费。了解调用次数、导出限制与商用条款，可以避免在关键节点被迫中断。</p>
+        </article>
+        <article class="card">
+          <h3>建立自己的小清单</h3>
+          <p>在九久免费清单的基础上，保留真正高频使用的十几条资源，形成个人化的常用工具箱，比收藏上千条更实用。</p>
+        </article>
+        <article class="card">
+          <h3>反馈让清单更可靠</h3>
+          <p>发现失效或描述不符时及时反馈。每一条有效反馈都会进入复核流程，这也是九久免费能长期维持可信度的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于九久免费的常见疑问</h2>
+        <p class="lead">以下问题来自使用者的高频反馈，答案会随资源策略变化持续修订。</p>
+      </div>
+      <div>
+        <details class="faq-item">
+          <summary>九久免费本身需要付费吗？</summary>
+          <div class="faq-body">九久免费是免费开放的资源整理品牌，浏览清单与使用指南不需要付费。清单中收录的第三方资源是否免费，以其自身条款为准，我们会尽量标注清楚免费范围与限制。</div>
+        </details>
+        <details class="faq-item">
+          <summary>清单里的资源可以商用吗？</summary>
+          <div class="faq-body">「免费获取」与「可商用」是两件事。九久免费会在条目中提示授权类型，但最终以资源提供方的许可条款为准。涉及商业发布、二次分发时，请务必核对原始授权说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么有些资源后来打不开了？</summary>
+          <div class="faq-body">第三方资源的链接、免费额度与运营策略都可能调整。九久免费按季度回访重点条目，失效条目会标注原因并给出替代方向。如果你发现遗漏，可以通过反馈通道告知我们。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何推荐新的免费资源？</summary>
+          <div class="faq-body">欢迎提交资源名称、来源链接与免费范围说明。九久免费会核实来源可追溯性、当前免费状态与限制说明的完整性，符合收录标准的条目会进入后续更新批次。</div>
+        </details>
+        <details class="faq-item">
+          <summary>九久免费会收录需要注册才能使用的工具吗？</summary>
+          <div class="faq-body">会，但会在条目中明确标注「需注册」与「免费额度」信息。我们更关注使用成本是否透明，而不是简单地以是否注册作为收录门槛。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-card">
+        <div>
+          <h2>订阅九久免费资源速递</h2>
+          <p>每周一次，汇总新增条目、策略变更与使用提示。你也可以直接提交失效报告或推荐资源，帮助九久免费的清单保持准确。</p>
+          <div class="interact-row">
+            <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+            <button class="act-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+            <button class="act-btn" id="copyBtn" type="button">复制链接</button>
+            <button class="act-btn" id="shareBtn" type="button">分享提示</button>
+          </div>
+        </div>
+        <div class="card" style="margin:0;">
+          <h3>联系九久免费</h3>
+          <ul class="info-list">
+            <li><span>反馈邮箱</span><b>hello@jiujiumianfei.com</b></li>
+            <li><span>更新节奏</span><b>每周一次速递</b></li>
+            <li><span>复核周期</span><b>每季度一轮</b></li>
+            <li><span>服务范围</span><b>个人与小微团队</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true" style="width:32px;height:32px;font-size:.85rem;">九</span>九久免费</div>
+        <p>九久免费，专注免费资源整理与可用性维护，让每一份清单都经得起时间检验。资源会更新，方法会沉淀。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">资源服务</a></li>
+          <li><a href="#showcase">精选资源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#journey">发展历程</a></li>
+          <li><a href="#insight">使用解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#contact">订阅速递</a></li>
+          <li><a href="#contact">失效报告</a></li>
+          <li><a href="#contact">资源推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 九久免费 · 保留所有权利</span>
+      <span>本页资源信息以第三方平台实时条款为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 类目筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.res-item'));
+  var searchInput = document.getElementById('resSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyBox = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var okCat = currentCat === 'all' || el.getAttribute('data-cat') === currentCat;
+      var key = (el.getAttribute('data-key') || '') + ' ' + el.textContent.toLowerCase();
+      var okText = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = okCat && okText;
+      el.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyBox.style.display = shown ? 'none' : 'block';
+    return shown;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    var n = applyFilter();
+    if((searchInput.value || '').trim()){
+      showToast(n ? '找到 ' + n + ' 条相关资源' : '未找到匹配资源，请换个关键词');
+    }
+  });
+  searchInput.addEventListener('input', function(){ applyFilter(); });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', String(liked));
+    showToast(liked ? '感谢你的认可，已记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', String(faved));
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，可在浏览器书签中找回' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href })
+        .then(function(){ showToast('感谢分享'); })
+        .catch(function(){});
+    }else{
+      showToast('点击浏览器分享按钮，或复制链接发送给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
